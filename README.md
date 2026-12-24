@@ -227,3 +227,4 @@ We want to engineer solutions that make a meaningful difference.
 ---
 
 **© NEXORA TECH — Engineering the Future Through Technology.**
+(Founder & Ceo Mr.TA.Asfak)
